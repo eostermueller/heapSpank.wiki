@@ -67,38 +67,6 @@ If the heapSpank.properties does not provide enough control for you, then just a
 
 
 
-#~/Documents/src/jsource/jmaphisto/JMapHisto/docs: ls
-Gemfile			_config.yml		_includes		_sass			deleteme.txt		roadmap.md
-LICENSE.txt		_data			_layouts		assets			index.md
-Rakefile		_docs			_pages			configuration.md	package.json
-#~/Documents/src/jsource/jmaphisto/JMapHisto/docs: find . -name "*config*"
-./_config.yml
-./configuration.md
-#~/Documents/src/jsource/jmaphisto/JMapHisto/docs: find . -name "roadmap*"
-./roadmap.md
-#~/Documents/src/jsource/jmaphisto/JMapHisto/docs: vi roadmap.md 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -155,4 +123,3 @@ The following shows the order of precedence of the 4 configuration options:
 4. heapSpank.properties file in heapSpank.jar file provides defaults for all variables.
  
  As an example, a variable like "org.heapspank.jmap.histo.live=true" in heapSpank.properties in same folder as heapSpank.jar will override the value of that same variable both in your heapSpank.properties in your home dir and in heapSpank.properties in the heapSpank.jar file.
- 
