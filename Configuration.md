@@ -32,12 +32,15 @@ Here are the various things you can configure (taken from [here](https://github.
     #Count of rows in main display, 1 row per class.
     org.heapspank.display.row.count=15
     
+    #Any classes (ex: java.util.StringBuffer) that match this regex will never show up on heapSpank display.  
     org.heapspank.regex.exclusion.filter=
     
     org.heapspank.screen.refresh.interval.seconds=1
     
+    #not yet supported
     org.heapspank.max.iterations=86000
     
+    #good for tinkering, providing pull requests.
     org.heapspank.view.class=com.github.eostermueller.heapspank.leakyspank.console.DefaultView
 
 ## Advanced Configuration
