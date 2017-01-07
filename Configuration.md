@@ -9,16 +9,6 @@ There are two other options for configuration:
  
         java -Dorg.heapspank.jmap.histo.interval.seconds=30 -jar heapSpank-0.8.jar 8173
         
-## Configuration File Precedence
-The following shows the order of precedence of the 4 configuration options:
-
-1. Java -D System Properties override all configuration.
-2. heapSpank.properties in same folder as heapSpank.jar
-3. heapSpank.properties in User's home dir.
-4. heapSpank.properties file in heapSpank.jar file provides defaults for all variables.
- 
- As an example, a variable like "org.heapspank.jmap.histo.live=true" in heapSpank.properties in same folder as heapSpank.jar will override the value of that same variable both in your heapSpank.properties in your home dir and in heapSpank.properties in the heapSpank.jar file.
- 
 ## Configuration Variables
     #The interval (in seconds) at which jmap -histo is invoked.
     org.heapspank.jmap.histo.interval.seconds=5
@@ -154,4 +144,14 @@ The following shows the order of precedence of the 4 configuration options:
     #Count of the 'leakiest' classes promoted from each window    #to an 'all time' list of leakest classes ever.    org.heapspank.suspect.count.per.window=15
     #Count of rows in main display, 1 row per class.
     org.heapspank.display.row.count=15
-search hit BOTTOM, continuing at TOP
+
+## Configuration File Precedence
+The following shows the order of precedence of the 4 configuration options:
+
+1. Java -D System Properties override all configuration.
+2. heapSpank.properties in same folder as heapSpank.jar
+3. heapSpank.properties in User's home dir.
+4. heapSpank.properties file in heapSpank.jar file provides defaults for all variables.
+ 
+ As an example, a variable like "org.heapspank.jmap.histo.live=true" in heapSpank.properties in same folder as heapSpank.jar will override the value of that same variable both in your heapSpank.properties in your home dir and in heapSpank.properties in the heapSpank.jar file.
+ 
