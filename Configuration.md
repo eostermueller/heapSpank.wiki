@@ -6,7 +6,7 @@ There should be no need to change heapSpank.properties inside the heapSpank.jar,
 
 There are two other options for configuration:
  * Create heapSpank.properties in your home directory, like "C:\Users\Betty\heapSpank.properties" or "/Users/Betty/heapSpank.properties".
- * Pass in heapSpank parameters as java system -D parameters, and override all values in heapSpank.properties files.  Example:
+ * Pass in heapSpank parameters as java system -D parameters.  This overrides all values in heapSpank.properties files.  Example:
  
         java -Dorg.heapspank.jmap.histo.interval.seconds=30 -jar heapSpank-0.8.jar 8173
         
