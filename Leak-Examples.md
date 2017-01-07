@@ -1,5 +1,4 @@
-This page is a place holder for some small Java test programs that leak memory.
-Compile and run these yourself and hook up heapSpank to see how quickly you can identify a leak.
+This page shows heapSpank in action.
 
 ##  Exhibit A
 
@@ -8,8 +7,8 @@ This screenshot shows one piece of code, with and without a memory leak.  See ho
 
 ##  Exhibit B
 
-
-This is a classic memory leak -- probably the most common one, too.
+Perhaps this is the most common memory leak -- filling up a container that is never cleared out.
+Compile and run this yourself -- should just take a minute to watch how heapSpank shows you the exact class name (MemLeak) of the culprit.
 
 > package com.post.memory.leak;
 > 
