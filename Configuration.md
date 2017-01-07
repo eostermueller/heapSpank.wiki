@@ -9,6 +9,7 @@ There are two other options for configuration:
         java -Dorg.heapspank.jmap.histo.interval.seconds=30 -jar heapSpank-0.8.jar 8173
         
 ## Configuration Variables
+Here are the various things you can configure (taken from [here](https://github.com/eostermueller/heapSpank/blob/master/src/main/resources/heapSpank.properties)).
     #The interval (in seconds) at which jmap -histo is invoked.
     org.heapspank.jmap.histo.interval.seconds=5
     
