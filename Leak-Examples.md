@@ -1,6 +1,9 @@
 This page is a place holder for some small Java test programs that leak memory.
+Compile and run these yourself and hook up heapSpank to see how quickly you can identify a leak.
 
-Here is Exhibit A, the leaker.
+##  Exhibit A
+
+This is a classic memory leak -- probably the most common one, too.
 
 > package com.post.memory.leak;
 > 
@@ -27,3 +30,7 @@ Here is Exhibit A, the leaker.
 > }
 
 taken from [here](https://www.toptal.com/java/hunting-memory-leaks-in-java).  
+
+##  Exhibit B
+
+[This](http://stackoverflow.com/questions/6470651/creating-a-memory-leak-with-java) stackoverflow question shows a number of different examples.  I've got it on my todo list to package these up nicecly for display and heapSpank demos.
