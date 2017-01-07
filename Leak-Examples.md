@@ -3,7 +3,7 @@ Compile and run these yourself and hook up heapSpank to see how quickly you can 
 
 ##  Exhibit A
 
-This screenshot shows one piece of code, with and without a memory leak.
+This screenshot shows one piece of code, with and without a memory leak.  See how LKY% goes to 100%?
 ![Quick Memory Leak Detection](https://cloud.githubusercontent.com/assets/175773/21078075/63990eb2-bf27-11e6-8b5e-5de636302fa6.png)
 
 ##  Exhibit B
