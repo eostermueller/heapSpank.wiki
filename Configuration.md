@@ -10,6 +10,7 @@ There are two other options for configuration:
         
 ## Configuration Variables
 Here are the various things you can configure (taken from [here](https://github.com/eostermueller/heapSpank/blob/master/src/main/resources/heapSpank.properties)).
+
     #The interval (in seconds) at which jmap -histo is invoked.
     org.heapspank.jmap.histo.interval.seconds=5
     
