@@ -1,4 +1,6 @@
 
+heapSpank works out-of-the-box without any configuration, but some parameters are available speed up or slow down data collection and tweak other things, like # of rows in the UI. 
+
 To configure heapSpank, just create heapSpank.properties in the same folder as the heapSpank.jar file.
 There should be no need to change heapSpank.properties inside the heapSpank.jar, where all the default values are stored.
 
