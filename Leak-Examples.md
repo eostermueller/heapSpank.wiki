@@ -33,4 +33,4 @@ taken from [here](https://www.toptal.com/java/hunting-memory-leaks-in-java).
 
 ##  Exhibit B
 
-[This](http://stackoverflow.com/questions/6470651/creating-a-memory-leak-with-java) stackoverflow question shows a number of different examples.  I've got it on my todo list to package these up nicecly for display and heapSpank demos.
+[This](http://stackoverflow.com/questions/6470651/creating-a-memory-leak-with-java) stackoverflow question shows a number of different examples of memory leaks.  I've got it on my todo list to package these up nicely for display and heapSpank demos.
