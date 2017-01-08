@@ -8,3 +8,6 @@ If it takes days to fill up and clear your old generation, heapSpank spank will 
 
 ## Low Overhead and High Ease of Use
 Monitoring is useless if a tool causes too much overhead.  Likewise, memory leaks and other problems linger when easy to use, easy to install monitoring isn't available.
+
+## Personalization
+Which classes eat up most of your heap?  Perhaps a large cache?  Coming soon, heapSpank will let you create a  'watch list' of the class names you care about the most.  In addition to the leakiest classes, the heapSpank watch list will show instance counts and byte consumption for the list of classes you configure.  Check out Issue #5.
