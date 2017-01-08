@@ -1,4 +1,4 @@
-I am aiming to make enhancements/fixes that fall in line with the priorities below.  Pull requests are welcome!
+I'd like the priorities below to guide enhancements/fixes.  Pull requests are welcome!
 
 ## Wider Distribution
 Looking to package heapSpank leak detection functionality with existing/popular monitoring frameworks or containers.  See enhancements [#7](https://github.com/eostermueller/heapSpank/issues/7), [#8](https://github.com/eostermueller/heapSpank/issues/8) and [#10](https://github.com/eostermueller/heapSpank/issues/10) for details.
